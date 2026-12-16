@@ -1,0 +1,3 @@
+# Мой день — лабораторная № 6
+Запуск: в папке проекта выполнить `python -m http.server 8000` (Windows: `py -m http.server 8000`), открыть http://localhost:8000 в Chrome. Для GitHub Pages загрузить содержимое папки в публичный репозиторий, Settings → Pages → Deploy from a branch → main / (root) → Save.
+Проверка: F12 → Application → Manifest, Service Workers. Установить приложение через меню Chrome или кнопку сайта. В DevTools → Network выбрать Offline и обновить страницу. В современных версиях Lighthouse категория PWA отсутствует; вместо нее зафиксировать Manifest и Service Workers, если преподаватель разрешает.
